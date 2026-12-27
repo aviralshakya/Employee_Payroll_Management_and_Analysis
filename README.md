@@ -1,7 +1,7 @@
 # Employee Payroll Management and Analysis
 
 ## Project Overview
-This project focuses on managing employee payroll and analysing data using Microsoft Excel and an interactive HTML dashboard. It provides insights into employee salaries, payroll expenses, deductions, and department-wise salary distribution.
+This project focuses on managing employee payroll and analysing data using Microsoft Excel and an interactive HTML dashboard. It provides insights into employee salaries, payroll expenses, deductions, and salary distribution by department.
 
 ## Project Objectives
 - Analyse employee payroll information.
@@ -15,8 +15,6 @@ This project focuses on managing employee payroll and analysing data using Micro
 - Pivot Tables
 - Excel Formulas
 - HTML
-- CSS
-- JavaScript (if applicable)
 
 ## Project Components
 
